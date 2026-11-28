@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineTix | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-[#0b1120] text-slate-100 font-sans min-h-screen flex items-center justify-center p-6 relative overflow-x-hidden antialiased">
+    <div class="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_top,rgba(159,18,57,0.18),transparent_55%)]"></div>
+
+    <a href="index.html" class="fixed top-6 left-6 z-20 inline-flex items-center gap-2 text-sm font-medium text-slate-400 hover:text-white transition">
+        <i class="fa-solid fa-arrow-left text-xs"></i>
+        <span>Kembali</span>
+    </a>
+
+    <div class="form-login relative z-10 w-full max-w-md bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl shadow-black/60">
+        <div class="form-header bg-gradient-to-br from-[#3b0d22] via-[#1c132d] to-slate-900 px-8 pt-8 pb-6 text-center border-b border-slate-800/80">
+            <span class="w-12 h-12 rounded-xl bg-rose-600 mx-auto flex items-center justify-center shadow-lg shadow-rose-600/30 mb-4">
+                <i class="fa-solid fa-film text-lg text-white"></i>
+            </span>
+            <h1 class="text-xl font-bold text-white tracking-tight">Masuk ke CineTix</h1>
+        </div>
+
+        <div class="p-8 space-y-6">
+            <form action="" class="form-body space-y-4">
+                <div class="space-y-1.5">
+                    <label for="usrnm" class="block text-xs font-medium text-slate-300 capitalize">email/username</label>
+                    <div class="relative">
+                        <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                        <input type="text" name="usrnm" id="usrnm" placeholder="Masukkan Email atau Username" class="w-full bg-slate-950/70 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm rounded-xl pl-10 pr-4 py-3 focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition">
+                    </div>
+                </div>
+
+                <div class="space-y-1.5">
+                    <label for="pass" class="block text-xs font-medium text-slate-300">Password</label>
+                    <div class="relative">
+                        <i class="fa-solid fa-lock absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                        <input type="password" name="pass" id="pass" placeholder="Masukkan Password" class="w-full bg-slate-950/70 border border-slate-800 text-slate-100 placeholder-slate-500 text-sm rounded-xl pl-10 pr-4 py-3 focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition">
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full mt-2 bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold py-3 px-4 rounded-xl shadow-lg shadow-rose-600/25 flex items-center justify-center gap-2 transition cursor-pointer">
+                    <i class="fa-solid fa-right-to-bracket text-xs"></i>
+                    <span>Masuk</span>
+                </button>
+            </form>
+
+            <div class="pt-4 border-t border-slate-800/80 text-center">
+                <a href="#" class="text-xs font-medium text-slate-400 hover:text-rose-400 underline-offset-4 hover:underline transition">Belum Punyaa akun? Daftar disini</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

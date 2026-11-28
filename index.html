@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineTix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-[#0b1120] text-slate-100 font-sans min-h-screen flex flex-col antialiased">
+    <nav class="sticky top-0 z-50 bg-[#0b1120]/90 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 font-extrabold text-xl tracking-tight text-white">
+                <span class="w-8 h-8 rounded-lg bg-rose-600 flex items-center justify-center shadow-lg shadow-rose-600/30">
+                    <i class="fa-solid fa-film text-sm text-white"></i>
+                </span>
+                <span>Cine<span class="text-rose-500">Tix</span></span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#film-list" class="text-white transition">Now Playing</a>
+                <a href="#film-list" class="text-slate-400 hover:text-white transition">Coming Soon</a>
+                <a href="#" class="text-slate-400 hover:text-white transition">Cek Tiket</a>
+            </div>
+
+            <a href="login.html" class="inline-flex items-center gap-2 bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-lg shadow-rose-600/25 transition">
+                <i class="fa-solid fa-right-to-bracket text-xs"></i>
+                <span>Login</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="flex-1">
+        <section class="jumbotron relative overflow-hidden bg-gradient-to-br from-[#2a0a18] via-[#131129] to-[#0b1120] border-b border-slate-800/60">
+            <div class="max-w-7xl mx-auto px-6 py-14 lg:py-16 flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+                <div class="right-side flex-1 max-w-2xl space-y-5">
+                    <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-rose-500/10 text-rose-400 border border-rose-500/25">
+                        <i class="fa-solid fa-fire text-[10px]"></i>
+                        Sedang Tayang Unggulan
+                    </span>
+
+                    <h2 class="title-jumbotron text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                        JUDUL FILM PALING HITS
+                    </h2>
+
+                    <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-300">
+                        <span class="px-2 py-0.5 rounded bg-slate-800/90 border border-slate-700 font-semibold text-white">13+</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-tag text-amber-400 text-xs"></i> Sci-Fi</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-regular fa-clock text-slate-400 text-xs"></i> 165 Menit</span>
+                        <span class="flex items-center gap-1 text-amber-400 font-semibold"><i class="fa-solid fa-star text-xs"></i> 9.1/10</span>
+                    </div>
+
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus cupiditate itaque ullam sint similique magni architecto repellendus quo molestiae sunt doloribus odit et nobis, consequuntur praesentium vitae. Adipisci cum aliquid natus. Necessitatibus voluptates ipsa illum iste suscipit odit vero tenetur excepturi! Tenetur architecto praesentium odio animi corporis sint illo esse.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <a href="#film-list" class="inline-flex items-center gap-2 bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold px-5 py-3 rounded-xl shadow-lg shadow-rose-600/30 transition">
+                            <i class="fa-solid fa-ticket"></i>
+                            <span>Pesan Tiket Sekarang</span>
+                        </a>
+                        <a href="#film-list" class="inline-flex items-center gap-2 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 text-slate-200 text-sm font-semibold px-5 py-3 rounded-xl transition">
+                            <span>Lihat Semua Film</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="left-side flex-shrink-0 flex justify-center lg:justify-end">
+                    <div class="relative w-64 sm:w-72 aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl shadow-black/70 border border-white/10 rotate-2 hover:rotate-0 transition-transform duration-300 bg-slate-900">
+                        <img src="https://picsum.photos/seed/cinetix-hero/400/550" alt="Poster Film Unggulan" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/20"></div>
+                        <div class="absolute top-3 left-3 px-2 py-0.5 rounded bg-black/60 backdrop-blur text-[11px] font-semibold text-white border border-white/10">
+                            13+
+                        </div>
+                        <div class="absolute top-3 right-3 px-2 py-0.5 rounded bg-black/60 backdrop-blur text-[11px] font-semibold text-amber-400 border border-white/10 flex items-center gap-1">
+                            <i class="fa-solid fa-star text-[10px]"></i> 9.1
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="film-list" class="film-list max-w-7xl mx-auto px-6 py-10 space-y-6">
+            <div class="topbar-film-list flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="tab-button inline-flex items-center p-1 rounded-xl bg-slate-900 border border-slate-800 w-fit">
+                    <p class="px-4 py-2 rounded-lg text-sm font-semibold bg-rose-600 text-white shadow-sm cursor-pointer">Now Playing</p>
+                    <p class="px-4 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white cursor-pointer transition">Coming Soon</p>
+                </div>
+                <div class="relative w-full sm:w-72">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-sm"></i>
+                    <input type="search" name="" id="" placeholder="Cari Judul Film..." class="w-full bg-slate-900 border border-slate-800 text-slate-200 placeholder-slate-500 text-sm rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:border-rose-500 focus:ring-1 focus:ring-rose-500 transition">
+                </div>
+            </div>
+
+            <div class="genre-chips flex flex-wrap items-center gap-2">
+                <p class="px-4 py-1.5 rounded-full text-xs font-semibold bg-amber-400 text-slate-950 cursor-pointer">Semua</p>
+                <p class="px-4 py-1.5 rounded-full text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 hover:text-white cursor-pointer transition">Sci-Fi</p>
+                <p class="px-4 py-1.5 rounded-full text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 hover:text-white cursor-pointer transition">Action</p>
+                <p class="px-4 py-1.5 rounded-full text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 hover:text-white cursor-pointer transition">Horor</p>
+                <p class="px-4 py-1.5 rounded-full text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 hover:text-white cursor-pointer transition">Animation</p>
+                <p class="px-4 py-1.5 rounded-full text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:border-slate-700 hover:text-white cursor-pointer transition">Drama</p>
+            </div>
+
+            <div class="card-film-list grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="card group bg-slate-900/80 border border-slate-800/90 rounded-2xl overflow-hidden hover:border-rose-500/40 transition-all duration-300 flex flex-col shadow-lg">
+                    <div class="card-image relative aspect-[4/3] overflow-hidden bg-slate-800">
+                        <img src="https://picsum.photos/seed/film-scifi/500/380" alt="Poster Film 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="card-body p-5 flex flex-col flex-1 justify-between gap-4">
+                        <div class="flex items-center justify-between text-xs">
+                            <p class="genre-film font-semibold text-amber-400">Sci-Fi</p>
+                            <p class="duration-film text-slate-400 flex items-center gap-1.5"><i class="clock-logo fa-regular fa-clock"></i> 124 Menit</p>
+                        </div>
+                        <h1 class="title-film text-lg font-bold text-white leading-snug">Judul Film</h1>
+                        <button class="choose-film w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-rose-600/20 transition cursor-pointer">
+                            <i class="calender-logo fa-regular fa-calendar"></i> Pilih Jadwal
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card group bg-slate-900/80 border border-slate-800/90 rounded-2xl overflow-hidden hover:border-rose-500/40 transition-all duration-300 flex flex-col shadow-lg">
+                    <div class="card-image relative aspect-[4/3] overflow-hidden bg-slate-800">
+                        <img src="https://picsum.photos/seed/film-action/500/380" alt="Poster Film 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="card-body p-5 flex flex-col flex-1 justify-between gap-4">
+                        <div class="flex items-center justify-between text-xs">
+                            <p class="genre-film font-semibold text-amber-400">Sci-Fi</p>
+                            <p class="duration-film text-slate-400 flex items-center gap-1.5"><i class="clock-logo fa-regular fa-clock"></i> 124 Menit</p>
+                        </div>
+                        <h1 class="title-film text-lg font-bold text-white leading-snug">Judul Film</h1>
+                        <button class="choose-film w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-rose-600/20 transition cursor-pointer">
+                            <i class="calender-logo fa-regular fa-calendar"></i> Pilih Jadwal
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card group bg-slate-900/80 border border-slate-800/90 rounded-2xl overflow-hidden hover:border-rose-500/40 transition-all duration-300 flex flex-col shadow-lg">
+                    <div class="card-image relative aspect-[4/3] overflow-hidden bg-slate-800">
+                        <img src="https://picsum.photos/seed/film-horror/500/380" alt="Poster Film 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <div class="card-body p-5 flex flex-col flex-1 justify-between gap-4">
+                        <div class="flex items-center justify-between text-xs">
+                            <p class="genre-film font-semibold text-amber-400">Sci-Fi</p>
+                            <p class="duration-film text-slate-400 flex items-center gap-1.5"><i class="clock-logo fa-regular fa-clock"></i> 124 Menit</p>
+                        </div>
+                        <h1 class="title-film text-lg font-bold text-white leading-snug">Judul Film</h1>
+                        <button class="choose-film w-full py-2.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md shadow-rose-600/20 transition cursor-pointer">
+                            <i class="calender-logo fa-regular fa-calendar"></i> Pilih Jadwal
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-slate-800/80 bg-[#080d1a] mt-12">
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-sm text-slate-400">
+            <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded bg-rose-600 flex items-center justify-center">
+                    <i class="fa-solid fa-film text-[10px] text-white"></i>
+                </span>
+                <p class="font-semibold text-white">CineTix <span class="font-normal text-slate-400">— Booking Bioskop Jadi Gampang</span></p>
+            </div>
+            <div class="text-xs sm:text-sm sm:text-right space-y-0.5">
+                <p class="text-slate-500 font-medium">Made By (Kelas IF-10):</p>
+                <p class="text-slate-300">Muhammad Fathul Falah - 10124392</p>
+                <p class="text-slate-300">Bagas Nurdiansyah - 10124361</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
