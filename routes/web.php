@@ -7,9 +7,8 @@ Route::get('/', function () {
     return view('layouts.app');
 });
 
-Route::get('/admin/dashboard', function () {
-    return '<h1>Berhasil masuk Dashboard Admin!</h1> <a href="/">Kembali</a>';
-})->middleware(['auth', 'role:admin']);
+// Route halaman admin dipisah ke routes/admin.php
+require __DIR__ . '/admin.php';
 
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login')->middleware('guest');
 Route::post('/login', [AuthController::class, 'login'])->middleware('guest');

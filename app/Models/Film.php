@@ -22,4 +22,17 @@ class Film extends Model
     {
         return $this->hasMany(Schedule::class, 'film_id', 'id');
     }
+
+    /**
+     * URL poster film. Mengembalikan null jika file belum ada,
+     * supaya tampilan bisa memakai gambar pengganti.
+     */
+    public function getPosterSrcAttribute(): ?string
+    {
+        if ($this->poster_url && file_exists(public_path('uploads/posters/' . $this->poster_url))) {
+            return asset('uploads/posters/' . $this->poster_url);
+        }
+
+        return null;
+    }
 }
